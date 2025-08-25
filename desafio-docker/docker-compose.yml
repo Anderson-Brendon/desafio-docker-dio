@@ -1,0 +1,8 @@
+services:
+  web:
+    image: httpd
+    container_name: apache_hello
+    ports:
+    - "8080:80"
+    volumes:
+    - /desafio-docker/html:user/local/apache2/htdocs
